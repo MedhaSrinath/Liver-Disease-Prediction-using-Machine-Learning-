@@ -5,14 +5,6 @@ This project uses machine learning techniques to predict liver disease using cli
 
 ---
 
-## Dataset
-Indian Liver Patient Dataset (ILPD)
-
-Source:
-https://archive.ics.uci.edu/dataset/225/ilpd+indian+liver+patient+dataset
-
----
-
 ## Technologies Used
 - Python
 - Pandas
@@ -54,6 +46,9 @@ The models were evaluated using:
 
 ## Dataset
 Indian Liver Patient Dataset (ILPD)
+
+Source:
+https://archive.ics.uci.edu/dataset/225/ilpd+indian+liver+patient+dataset
 
 ---
 
